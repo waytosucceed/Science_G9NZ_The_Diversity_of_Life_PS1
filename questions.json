@@ -1,0 +1,126 @@
+{
+  "heading": "G9NZ_The Diversity of Life",
+  "topics": [
+    {
+      "heading": "The Diversity of Life",
+      "questions": [
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": ["Look at the diagrams below and identify each organism.<br><img width='40%' src='./assests/images/2.png'><br>A: ______<br>B: ______<br>C: ______<br>D: ______<br>E: ______<br>F: ______<br><br><i>Hint: Salmonella, Escherichia coli (E. coli), Streptococcus, Lactobacillus, Archaebacteria, Cyanobacteria (Blue-green algae)</i>"],
+          "input": ["","","","","",""],
+          "answer": ["Escherichia coli (E. coli)","Lactobacillus","Streptococcus","Salmonella","Cyanobacteria (Blue-green algae)","Archaebacteria"]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": ["What are the main characteristics of bacteria (Eubacteria)? <br>Discuss how bacteria can be both useful and harmful, using examples to support your answer. (3 marks)"],
+          "text_area": "",
+          "answer": ["Bacteria (Eubacteria) are unicellular prokaryotic organisms, which means they are made of a single cell and do not have a nucleus. <br>They can be found almost everywhere, including soil, water, air, and inside living organisms. <br>Bacteria come in different shapes, such as spherical, rod-shaped, and spiral-shaped.<br>Bacteria can be both useful and harmful. <br>Some bacteria are beneficial to humans. <br>For example: Lactobacillus is used to make yoghurt and cheese, while Escherichia coli (E. coli) helps digest food in our intestines. <br>However, some bacteria can cause diseases. <br>For example: Streptococcus can cause throat infections, and Salmonella can cause food poisoning."]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": ["Archaea can survive in some of the harshest environments on Earth.<br>Explain why they are able to do this, using one specific environment as an example."],
+          "text_area": "",
+          "answer": ["Archaea can survive in some of the harshest environments on Earth because they have special cell membrane structures that protect their cells from extreme conditions. These adaptations allow them to live in places where most other organisms cannot survive. <br>For example: Thermoproteus tenax lives in volcanic hot springs and mud pools with temperatures between 85°C and 96°C. Its specialised cell membrane helps it withstand these extremely high temperatures, allowing it to survive and reproduce in such environments. "]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+          "question": ["Look at the diagrams below and identify each organism.<br><img width='40%' src='./assests/images/3.png'><br>A: ______<br>B: ______<br>C: ______<br>D: ______<br><br><i>Hint: Kelp, Mushroom, Yeast, Paramecium, Amoeba, Euglena </i>"],
+          "input": ["","","","","",""],
+          "answer": ["Paramecium","Amoeba","Kelp","Euglena","Yeast","Mushroom"]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+           "question": ["Explain how protozoans and algae obtain their food. <br>Compare the nutritional modes of these two groups of protists. (2 marks)"],
+          "text_area": "",
+          "answer": ["Protozoans and algae are both members of the kingdom Protista, but they obtain their food in different ways. <br>Protozoans get their food by feeding on other organisms or organic material in their environment.<br>Examples of protozoans include Amoeba and Paramecium. <br>In contrast, algae make their own food using photosynthesis, a process that uses sunlight to produce food. <br>Examples of algae include Euglena and kelp. "]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+          "question": ["Fungi were once grouped with plants but are now placed in a separate kingdom. <br>Give reasons for this change in classification. (2 marks)"],
+          "text_area": "",
+          "answer": ["Fungi were once grouped with plants because they are usually fixed in one place and do not move around. <br>However, scientists later discovered important differences that led to fungi being placed in their own kingdom.<br>Unlike plants, fungi cannot make their own food through photosynthesis. Instead, they obtain nutrients by absorbing them from dead or decaying organic matter in their surroundings. <br>In addition, although fungi have cell walls like plants, their method of obtaining food is very different. These differences showed that fungi are not true plants, so scientists classified them into a separate kingdom."]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": [" Look at the diagrams below and identify each plant.<br><img width='40%' src='./assests/images/4.png'><br>A: ______<br>B: ______<br>C: ______<br>D: ______<br><br><i>Hint: Conifer, Moss, Fern, Flowering plant</i>"],
+          "input": ["","","",""],
+          "answer": ["Moss","Fern","Conifer","Flowering plant"]
+        },
+        {
+          "questionNo": 8,
+          "section": "long",
+          "marks": 5,
+          "question": ["List the major divisions of the plant kingdom (Plantae). (3 marks)"],
+          "text_area": "",
+          "answer": ["he four major divisions of the plant kingdom (Plantae) are:<br>Mosses (Bryophytes): The smallest and simplest plants. They grow in damp environments and do not have true roots, stems, leaves, or vascular tissues.<br>Ferns (Pteridophytes):Plants that have roots, stems, leaves, and vascular tissues. Unlike many other plants, they reproduce using spores instead of seeds.<br>Conifers (Gymnosperms):Plants that produce seeds but do not produce flowers or fruits. Their seeds are not enclosed within fruits. Examples include pine trees and kauri trees.<br>Flowering Plants (Angiosperms):Plants that have roots, stems, leaves, vascular tissues, flowers, seeds, and fruits. They are the most diverse group of plants and include most plants we see every day."]
+        },
+        {
+          "questionNo": 9,
+          "section": "long",
+          "marks": 5,
+          "question": ["Use the information in the flow chart to identify the plant divisions represented by A, B, C and D.<br>A: ______<br>B: ______<br>C: ______<br>D: ______<br><br><i>Hint: Conifer, Moss, Fern, Flowering plant</i>"],
+          "input": ["","","",""],
+          "answer": ["Moss","Fern","Conifer","Flowering plant"]
+        },
+         {
+          "questionNo": 10,
+          "section": "long",
+          "marks": 5,
+          "question": "Explain the difference between a prokaryotic cell and a eukaryotic cell.",
+          "type": "table",
+          "table": {
+            "columns": ["Prokaryotic cell", "Eukaryotic cell"],
+            "rows": [
+              ["", ""],
+              ["", ""],
+              ["", ""],
+              ["", ""],
+              ["", ""],
+              ["", ""],
+              ["", ""]
+            ]
+          },
+          "answer": [
+            ["They do not have a true nucleus. Their DNA is present in a region called nucleoid.", "They have a true nucleus enclosed by a nuclear membrane."],
+            ["They lack membrane bound cell organelles.", "They contain membrane bound cell organelles like mitochondria."],
+            ["Usually smaller in size (1-10μm).", "Usually larger in size (5-100μm)."],
+            ["They have 70s ribosomes which are smaller.","They have 80s ribosomes which are larger."],
+            ["Generally simple in structure.","Generally more complex in structure."],
+              ["They are mostly unicellular.", "They can be unicellular or multicellular."],
+              ["Examples include bacteria etc.", "Examples include plants, animals, and fungal cells etc."]
+          ]
+        },
+        {
+          "questionNo": 11,
+          "section": "long",
+          "marks": 5,
+          "question": [" Describe the steps involved in preparing a microscope slide for observation."],
+         "text_area": "",
+          "answer": ["To prepare a microscope slide for observation, follow these steps:<br>1. Place the specimen in the centre of a clean glass slide and ensure it is flat and spread out. <br>2. Add a few drops of stain (e.g. iodine for plant cells or methylene blue for animal cells) to make the specimen easier to see.<br>3. Hold the coverslip by its edge and position one side so it touches the slide next to the specimen.<br>4. Slowly lower the coverslip using tweezers to avoid trapping air bubbles.<br>5. Place the prepared slide onto the microscope stage and secure it with stage clips."]
+        },
+        {
+          "questionNo": 12,
+          "section": "long",
+          "marks": 5,
+          "question": [" Outline the procedure for observing a specimen using a light microscope after the slide has been prepared."],
+         "text_area": "",
+          "answer": ["To observe a specimen using a light microscope after the slide has been prepared, follow these steps:<br>1. Place the prepared slide on the stage and secure it with stage clips.:<br>2. Start with the lowest power objective lens to locate the specimen.:<br>3. Use the coarse focus knob to bring the specimen into general focus.:<br>4. Adjust the light using the diaphragm/illuminator to get a clear image.:<br>5. Use the fine focus knob to sharpen the image.:<br>6. If needed, switch to higher power objectives and refocus using only the fine focus knob.:<br>7. Adjust the slide position to centre the specimen in the field of view."]
+        }
+      ]
+    }
+  ]
+}
